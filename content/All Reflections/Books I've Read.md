@@ -13,8 +13,9 @@
 9. Teme Abdullah. (2018). Arkitek Jalanan. Iman Publications
 10. Newport, C. (2019). Digital Minimalism: Choosing a Focused Life in a Noisy World. Portfolio/Penguin 
 11. Goggins, D. (2018). Can’t Hurt Me : Master Your Mind And Defy The Odds. BookBaby.
-12. Housel, M. (2025). The Art of Spending Money: Simple Choices for A Richer Life. Portfolio/Penguin.
-13. The Secrets of Mahathir's Years ; I can't find the book in the ISBN database.
+12. Carnegie, D. (1936). How to Win Friends and Influence People. Simon & Schuster.
+13. Housel, M. (2025). The Art of Spending Money: Simple Choices for A Richer Life. Portfolio/Penguin.
+14. The Secrets of Mahathir's Years ; I can't find the book in the ISBN database.
 
 ![[Pasted image 20260923204053.png]]
 

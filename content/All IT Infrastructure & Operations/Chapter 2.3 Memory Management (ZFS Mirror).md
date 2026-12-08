@@ -204,3 +204,33 @@ kunfayakun@zfs-auto-snap_frequent-2026-09-10-0747     0B      -  7.20G  -
 kunfayakun@zfs-auto-snap_weekly-2026-09-10-0758       0B      -  7.20G  -
 [SERV] f8un99@seb:~ Ψ 
 ```
+
+### Additional 
+
+Kalau ZFS amik banyak sangat RAM (8 GB -> 4GB )
+
+1. Check Dataset ZFS
+
+```bash
+zfs get dedup
+```
+
+Jika semua dataset menunjukkan nilai off (tetapan lalai ZFS), had 4 GB (atau 6 GB jika mahu lebih ruang metadata cache bagi storan bersaiz lebih 15–20 TB) boleh digunakan tanpa sebarang masalah.
+
+2. Hadkan to 4GB
+
+```bash
+echo 4294967296 | sudo tee /sys/module/zfs/parameters/zfs_arc_max
+```
+
+3. Simpan config so that permanent 
+
+```bash
+echo "options zfs zfs_arc_max=4294967296" | sudo tee /etc/modprobe.d/zfs.conf sudo update-initramfs -u
+```
+
+4. Check (wait for a few seconds)
+
+```bash
+awk '/^size / {printf "ZFS ARC: %.2f GiB\n", $3/1024/1024/1024}' /proc/spl/kstat/zfs/arcstats free -h
+```
