@@ -52,7 +52,7 @@ Thank you to parents amanda sebab sudi hantar kitorang ke kolej sebab ingatkan d
 
 ![[472311384_1108032344350818_7497220544064599922_n.jpg]]
 
-<!-- Column 2 -->
+
 Kitorang dapat 2 award 
 
 1. RnD Award

@@ -10,6 +10,7 @@ Update Version : MAJOR.MINOR.PATCH
 13/12/2026 15:03
 - Commit :
 1. Update the cosmetics for the blog (running black hole and themes)
+2. Restructure All Reflections 
 
 ### Update 1.4.3
 28/10/2026 22:34

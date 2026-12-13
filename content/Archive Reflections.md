@@ -2,64 +2,37 @@
 {}
 ---
 
-### Project X
+![[489891455_2169367506849064_1132546384158229540_n.jpg]]
+
+> *Khairani Ashry did a TedTalk and she said “Look inward and ask yourself does this bring me joy and happy? Does this align with me? Eventually you will find your answer. In the end it wasn’t about finding the perfect plan. It was about finding myself and build my life around it”* 
+> [When You're Lost, Pursue Yourself | Khairani Ashry | TEDxAnggerek Desa Youth](https://youtu.be/e4K9NH7-6I4?si=NZShax9tXpJlYfak)
+
+### Thoughts
+
 ---
-Fitness
-- Parent Item: [[Project X]]
-- [[Georgetown Half Marathon ( 5 KM )]] & [[Mini Food Hunt in Penang]]
-- [[Perak Sprint Triathlon]]
-- [[Seremban Half 2025]]
+- [[Why Comfort Kills You?]]
+- [[Beyond Medals and Metrics]]
+- [[Pursue It!]]
 
-Parent Item: [[Hike to Gunung Bubu !]]
-- [[20-8-2025]]
-- [[D- Day !]]
-- [[D- Day Cont. !]]
-
-Parent Item: [[Hike to Gunung Angsi !]]
-- [[Ascent]]
-- [[Puncak]]
-- [[Descent]]
-
-### How It All Began (Recommended!)
+### Story
 ---
-**My journey to computer science stream**
-- Parent Item: [[How It All Began !]]
-- [[Child]]
+- [[Project X]] ; My Fitness Journey
+- [[Dubai]]
+- [[My Accounts Got Hacked]]
+- [[Tayar Botak, Time to Change]]
+- [[Hilangkan Bengkak dengan Daun]]
+- [[Inner Child in Gaming]]
 - [[Land Rover 4x4 In Schools National Finals]]
 - [[Diploma]]
-- [[Konvokesyen Diploma !]]
 - [[My First Hackathon and We Won !]]
 
-### Dubai (Recommended!)
----
-Parent Item: [[Dubai Dumps]]
-- [[Flight To Dubai]]
-- [[Al Hamriya]]
-- [[Burj Khalifa]]
-- [[Dubai Frame]]
-- [[Dubai Mall]]
-- [[Ferrari World]]
-- [[Museum Of The Future]]
-- [[Sharjah Desert]]
-- [[Sheikh Zayed Grand Mosque]]
-- [[What I Eat In Dubai]]
-
-### Diploma Internship
----
-Parent Item: [[Diploma Internship !]] 
-- [[Main Project Cont]]
-- [[Final Report]]
-- [[Side Quest]]
-
 ### Others
+
 ---
-- [[First Page]]
-- [[Beyond Medals and Metrics]]
-- [[Inner Child in Gaming]]
-- [[Penang War Museum]]
-- [[Tayar Botak, Time to Change]]
-- [[Tuan Aznil]]
-- [[First Bicycle Ride in Jasin]]
-- [[Books I've Read]] 
-- [[Hilangkan Bengkak dengan Daun]]
-- [[My Accounts Got Hacked]]
+- [[Books I've Read]]
+
+
+
+
+
+

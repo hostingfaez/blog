@@ -31,4 +31,4 @@ Rear:  A   |   A
 
 Bila dah siap buat alignement so that tak lari.
 
-![[untitled-1.jpeg]]
+
