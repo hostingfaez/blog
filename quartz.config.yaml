@@ -16,30 +16,30 @@ configuration:
     fontOrigin: googleFonts
     cdnCaching: true
     typography:
-      header: Schibsted Grotesk
-      body: Source Sans Pro
-      code: IBM Plex Mono
+      header: JetBrains Mono
+      body: JetBrains Mono
+      code: JetBrains Mono
     colors:
       lightMode:
-        light: "#faf8f8"
-        lightgray: "#e5e5e5"
-        gray: "#b8b8b8"
-        darkgray: "#4e4e4e"
-        dark: "#2b2b2b"
-        secondary: "#284b63"
-        tertiary: "#84a59d"
-        highlight: rgba(143, 159, 169, 0.15)
-        textHighlight: "#fff23688"
+        light: "#FFFFFF"
+        lightgray: "#F1EFF8"
+        gray: "#4F477D"
+        darkgray: "#2A2748"
+        dark: "#15122A"
+        secondary: "#1A2252"
+        tertiary: "#7091E6"
+        highlight: rgba(112, 145, 230, 0.35)
+        textHighlight: "#ADBBDA66"
       darkMode:
-        light: "#161618"
-        lightgray: "#393639"
-        gray: "#646464"
-        darkgray: "#d4d4d4"
-        dark: "#ebebec"
-        secondary: "#7b97aa"
-        tertiary: "#84a59d"
-        highlight: rgba(143, 159, 169, 0.15)
-        textHighlight: "#b3aa0288"
+        light: "#15122A"
+        lightgray: "#221D3D"
+        gray: "#A69ED2"
+        darkgray: "#C9C3E6"
+        dark: "#EDE8F5"
+        secondary: "#7091E6"
+        tertiary: "#ADBBDA"
+        highlight: rgba(112, 145, 230, 0.45)
+        textHighlight: "#7091E655"
 plugins:
   - source: github:quartz-community/created-modified-date
     enabled: true
@@ -68,11 +68,8 @@ plugins:
     enabled: true
     order: 40
   - source: github:quartz-community/table-of-contents
-    enabled: true
+    enabled: false
     order: 50
-    layout:
-      position: right
-      priority: 30
   - source: github:quartz-community/crawl-links
     enabled: true
     options:
@@ -144,7 +141,8 @@ plugins:
     enabled: true
     layout:
       position: right
-      priority: 10
+      priority: 20
+      display: desktop-only
   - source: github:quartz-community/search
     enabled: true
     layout:
@@ -200,8 +198,7 @@ plugins:
     enabled: true
     options:
       links:
-        GitHub: https://github.com/jackyzha0/quartz
-        Discord Community: https://discord.gg/cRFFHYye7t
+        Main Website: https://www.faezyahizan.xyz
   - source: github:quartz-community/recent-notes
     enabled: false
     options:

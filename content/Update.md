@@ -6,6 +6,11 @@ Notes : Log update include changes to the framework or structure for **ALL** of 
 
 Update Version : MAJOR.MINOR.PATCH
 
+### Update 1.5.1
+13/12/2026 15:03
+- Commit :
+1. Update the cosmetics for the blog (running black hole and themes)
+
 ### Update 1.4.3
 28/10/2026 22:34
 - Commit :

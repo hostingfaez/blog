@@ -17,7 +17,6 @@ A minimal blog and personal knowledge base powered by **Quartz**. This project f
 
 ### Links
 ---
-- Main Website : www.faezyahizan.xyz 
 - [[Archive Reflections]]
 - [[IT Infrastructure & Operations]]
 - [[Update]]
