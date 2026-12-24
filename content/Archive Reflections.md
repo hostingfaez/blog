@@ -13,6 +13,7 @@
 - [[Why Comfort Kills You?]]
 - [[Beyond Medals and Metrics]]
 - [[Pursue It!]]
+- [[Be Creative]]
 
 ### Story
 ---
