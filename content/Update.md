@@ -6,21 +6,33 @@ Notes : Log update include changes to the framework or structure for **ALL** of 
 
 Update Version : MAJOR.MINOR.PATCH
 
+
+### Update 1.5.2 
+2026-12-25 15:48
+- Commit :
+1. From this day and date I try to be independent and try to use Emacs as my default text editor (not Obsidian anymore)
+2. all of my workflows is dependent on Emacs and only Emacs.
+
+
 ### Update 1.5.1
 13/12/2026 15:03
 - Commit :
 1. Update the cosmetics for the blog (running black hole and themes)
 2. Restructure All Reflections 
 
+
 ### Update 1.4.3
 28/10/2026 22:34
 - Commit :
 1. Fully transfer blog files to server 
 2. Edit and access files remotely 
+
+
 ### Update 1.4.2
 13/09/2026 21:37
 - Commit :
 1. Clean URL for Profile (about me), Projects and Books
+
 
 ### Update 1.4.1
 31/08/2026 21:39
@@ -28,6 +40,8 @@ Update Version : MAJOR.MINOR.PATCH
 1. Change the date and time format
 2. Change the system architecture
 3. Change from Linux -> IT Infrastructure & Operations
+
+
 ### Update 1.3.4
 2026-07-14 12:33
 - Commit :
@@ -35,12 +49,14 @@ Update Version : MAJOR.MINOR.PATCH
 2. Start Debian and Ubuntu documentations wiki (sort of)
 3. i speak no ingles but IM EXCITED
 
+
 ### Update 1.3.3
 2026-06-19 23:10
 - Commit :
 1. Add GIFs to the website
 2. Update Books website (add coming soon banner) 
 3. Add [[Books I've Read]] 
+
 
 ### Update 1.3.2
 2026-05-31 09:34
