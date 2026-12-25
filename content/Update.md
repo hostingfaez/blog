@@ -8,7 +8,7 @@ Update Version : MAJOR.MINOR.PATCH
 
 
 ### Update 1.5.2 
-2026-12-25 15:48
+25/12/2026 15:48
 - Commit :
 1. From this day and date I try to be independent and try to use Emacs as my default text editor (not Obsidian anymore)
 2. all of my workflows is dependent on Emacs and only Emacs.
